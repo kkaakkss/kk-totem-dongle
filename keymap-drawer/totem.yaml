@@ -246,7 +246,7 @@ combos:
 - p: [12, 11]
   k: Sft+T
   l: [QWERTY]
-- p: [11, 24]
+- p: [11, 13]
   k: {t: QWERTY, h: toggle}
   l: ['navi, num']
 - p: [1, 2, 3]
@@ -264,7 +264,7 @@ combos:
 - p: [6, 8]
   k: Sft+O
   l: [QWERTY]
-- p: [11, 13]
+- p: [11, 24]
   k: C
   l: [QWERTY]
 - p: [27, 29]
@@ -286,8 +286,8 @@ combos:
   k: Z
   l: [QWERTY]
 - p: [18, 16]
-  k: P
+  k: RIGHT ALT
   l: [QWERTY]
-- p: [27, 18]
+- p: [18, 28]
   k: '?'
   l: [QWERTY]
