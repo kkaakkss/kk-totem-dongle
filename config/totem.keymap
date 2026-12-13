@@ -469,7 +469,7 @@
 
         dtap_to_l0 {
             bindings = <&to 0>;
-            key-positions = <11 24>;
+            key-positions = <11 13>;
             layers = <2>;
         };
 
@@ -505,7 +505,7 @@
 
         R_c {
             bindings = <&kp C>;
-            key-positions = <11 13>;
+            key-positions = <11 24>;
             layers = <0>;
         };
 
@@ -545,15 +545,15 @@
             layers = <0>;
         };
 
-        R_p2 {
-            bindings = <&kp P>;
+        R_ralt {
+            bindings = <&kp RIGHT_ALT>;
             key-positions = <18 16>;
             layers = <0>;
         };
 
         R_q2 {
             bindings = <&kp QUESTION>;
-            key-positions = <27 18>;
+            key-positions = <18 28>;
             layers = <0>;
         };
     };
