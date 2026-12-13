@@ -12,14 +12,14 @@ layers:
   - O
   - P
   - C
-  - S
+  - {t: S, h: LEFT SHIFT}
   - {t: D, h: LSHFT}
   - {t: F, h: LSHFT}
   - {t: G, s: H}
   - H
   - {t: J, h: LSHIFT}
   - {t: K, h: LSHIFT}
-  - L
+  - {t: L, h: LEFT SHIFT}
   - ;
   - LEFT SHIFT
   - Z
