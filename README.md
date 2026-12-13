@@ -1,3 +1,5 @@
+> 2026-12-13: 공통 35키/4레이어를 Nano35 기준으로 통일했습니다. [변경·설치·검증 안내](docs/nano35-alignment.md). TOTEM 추가 3키는 유지하며, OLED 타이머·트랙볼 기능은 제외합니다.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="/docs/images/TOTEM_logo_dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="/docs/images/TOTEM_logo_bright.svg">

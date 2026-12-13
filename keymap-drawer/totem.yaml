@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: totem}
 layers:
-  QWERTY:
+  QWER:
   - {t: V, s: V}
   - {t: W, s: W}
   - {t: E, s: E}
@@ -12,15 +12,15 @@ layers:
   - O
   - P
   - C
-  - {t: S, h: LEFT SHIFT}
+  - {t: S, h: LSHFT}
   - {t: D, h: LSHFT}
   - {t: F, h: LSHFT}
   - {t: G, s: H}
   - H
   - {t: J, h: LSHIFT}
   - {t: K, h: LSHIFT}
-  - {t: L, h: LEFT SHIFT}
-  - ;
+  - {t: L, h: LSHIFT}
+  - {t: ;, h: ':'}
   - LEFT SHIFT
   - Z
   - X
@@ -35,13 +35,13 @@ layers:
   - LSHFT
   - LCTRL
   - LALT
-  - {t: SPACE, h: '`\f & navi'}
-  - {t: SPACE, h: LEFT SHIFT}
+  - {t: SPACE, h: F|Nav}
   - RIGHT ALT
-  - '&mo_NumNav_dt_to_NavNum'
-  '`\f & navi':
-  - '`'
-  - F2
+  - {t: SPACE, h: LSHIFT}
+  - {t: NUM, h: tap BASE, s: 2x NUM}
+  F|Nav:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - F3
   - F4
   - F5
@@ -52,9 +52,9 @@ layers:
   - {t: PG UP, h: Ctl+HOME}
   - Ctl+A
   - Ctl+S
+  - LSHIFT
   - Ctl+PG UP
   - Ctl+PAGE DOWN
-  - ''
   - {t: BT, h: '1'}
   - LEFT ARROW
   - DOWN
@@ -78,21 +78,21 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  navi, num:
-  - {t: PG UP, h: Ctl+HOME}
-  - HOME
-  - UP
-  - END
+  R_Num:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Sft+F2
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - +
   - '7'
   - '8'
   - '9'
   - '*'
-  - {t: PG DN, h: Ctl+END}
-  - LEFT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - LEFT SHIFT
-  - RIGHT
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '-'
   - '4'
@@ -102,7 +102,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+ENTER
+  - Sft+F3
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '='
@@ -114,13 +114,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: SPACE, h: LEFT SHIFT}
   - '0'
-  - '&t_dot_dt_to0'
+  - {t: ., s: 2x BASE}
   OSL:
   - Alt+F4
-  - F23
-  - F22
+  - F13
+  - F14
   - Gui+R
   - Sft+F2
   - {t: BT, h: '0'}
@@ -139,10 +139,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&bt_in_out'
-  - F21
-  - F19
-  - F20
-  - F18
+  - F15
+  - F16
+  - F17
+  - Gui+TAB
   - Gui+HOME
   - {t: BT, h: '2'}
   - {t: ▽, type: trans}
@@ -157,137 +157,144 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
+- p: [0, 9]
+  k: Studio Unlock
+  l: [OSL]
 - p: [16, 17]
   k: ENTER
-  l: [QWERTY]
+  l: [QWER]
 - p: [12, 13]
   k: ENTER
-  l: [QWERTY]
+  l: [QWER]
 - p: [28, 29]
   k: DELETE
-  l: [QWERTY, 'navi, num', '`\f & navi']
+  l: [QWER, R_Num, F|Nav]
 - p: [23, 24]
   k: DELETE
-  l: [QWERTY, '`\f & navi', 'navi, num']
+  l: [QWER, F|Nav, R_Num]
 - p: [27, 28]
   k: BACKSPACE
-  l: [QWERTY, 'navi, num', '`\f & navi']
+  l: [QWER, R_Num, F|Nav]
 - p: [22, 23]
   k: BACKSPACE
-  l: [QWERTY, 'navi, num', '`\f & navi']
+  l: [QWER, R_Num, F|Nav]
 - p: [21, 22]
   k: CAPSLOCK
-  l: [QWERTY]
+  l: [QWER]
 - p: [0, 1]
   k: ESCAPE
-  l: [QWERTY]
+  l: [QWER]
 - p: [11, 12, 13]
   k: {t: OSL, h: sticky}
-  l: [QWERTY]
+  l: [QWER]
 - p: [7, 6]
   k: Sft+HOME
-  l: ['`\f & navi']
+  l: [F|Nav]
 - p: [8, 7]
   k: Sft+END
-  l: ['`\f & navi']
+  l: [F|Nav]
 - p: [16, 17]
   k: Ctl+LEFT ARROW
-  l: ['`\f & navi']
+  l: [F|Nav]
 - p: [17, 18]
   k: Ctl+RIGHT
-  l: ['`\f & navi']
+  l: [F|Nav]
 - p: [24, 25]
   k: SPACE
-  l: [QWERTY]
+  l: [QWER]
 - p: [11, 10]
   k: TAB
-  l: [QWERTY, 'navi, num']
+  l: [QWER, R_Num]
 - p: [6, 7]
   k: '-'
-  l: [QWERTY]
+  l: [QWER]
 - p: [18, 19]
   k: ''''
-  l: [QWERTY]
-- p: [11, 24]
-  k: '&mo_dtap_to_NavNum'
-  l: [QWERTY]
+  l: [QWER]
+- p: [11, 13]
+  k: {t: NUM, h: hold, s: 2x toggle}
+  l: [QWER]
 - p: [3, 4]
   k: (
+  l: [QWER, F|Nav, R_Num, OSL]
 - p: [6, 5]
   k: )
+  l: [QWER, F|Nav, R_Num, OSL]
 - p: [13, 14]
   k: '['
+  l: [QWER, F|Nav, R_Num, OSL]
 - p: [16, 15]
   k: ']'
+  l: [QWER, F|Nav, R_Num, OSL]
 - p: [1, 2, 0]
   k: Gui+L
-  l: [QWERTY]
+  l: [QWER]
 - p: [1, 2]
   k: Sft+HOME
-  l: ['navi, num']
+  l: [R_Num]
 - p: [2, 3]
   k: Sft+END
-  l: ['navi, num']
+  l: [R_Num]
 - p: [11, 12]
   k: Ctl+LEFT
-  l: ['navi, num']
+  l: [R_Num]
 - p: [12, 13]
   k: Ctl+RIGHT
-  l: ['navi, num']
+  l: [R_Num]
 - p: [7, 8]
   k: '`'
-  l: [QWERTY]
+  l: [QWER]
 - p: [29, 30]
   k: \
-  l: [QWERTY]
+  l: [QWER]
 - p: [26, 27]
   k: B
-  l: [QWERTY]
+  l: [QWER]
 - p: [12, 11]
   k: Sft+T
-  l: [QWERTY]
+  l: [QWER]
 - p: [11, 13]
-  k: {t: QWERTY, h: toggle}
-  l: ['navi, num']
+  k: BASE
+  l: [R_Num]
 - p: [1, 2, 3]
   k: F2
-  l: [QWERTY]
-- p: [17, 27]
-  k: '?'
-  l: [QWERTY]
-- p: [2, 3]
-  k: Sft+R
-  l: [QWERTY]
-- p: [2, 1]
-  k: Sft+E
-  l: [QWERTY]
-- p: [6, 8]
-  k: Sft+O
-  l: [QWERTY]
-- p: [11, 24]
-  k: C
-  l: [QWERTY]
-- p: [27, 29]
-  k: Sft+P
-  l: [QWERTY]
-- p: [11, 23]
-  k: Sft+W
-  l: [QWERTY]
-- p: [24, 12]
-  k: Sft+Q
-  l: [QWERTY]
-- p: [18, 17]
-  k: P
-  l: [QWERTY]
-- p: [1, 3]
-  k: V
-  l: [QWERTY]
-- p: [22, 24]
-  k: Z
-  l: [QWERTY]
-- p: [18, 16]
-  k: RIGHT ALT
-  l: [QWERTY]
+  l: [QWER]
 - p: [18, 28]
   k: '?'
-  l: [QWERTY]
+  l: [QWER]
+- p: [17, 27]
+  k: '!'
+  l: [QWER]
+- p: [2, 3]
+  k: Sft+R
+  l: [QWER]
+- p: [2, 1]
+  k: Sft+E
+  l: [QWER]
+- p: [6, 8]
+  k: Sft+O
+  l: [QWER]
+- p: [11, 24]
+  k: C
+  l: [QWER]
+- p: [27, 29]
+  k: Sft+P
+  l: [QWER]
+- p: [11, 23]
+  k: Sft+W
+  l: [QWER]
+- p: [24, 12]
+  k: Sft+Q
+  l: [QWER]
+- p: [18, 17]
+  k: P
+  l: [QWER]
+- p: [1, 3]
+  k: V
+  l: [QWER]
+- p: [22, 24]
+  k: Z
+  l: [QWER]
+- p: [18, 16]
+  k: RIGHT ALT
+  l: [QWER]

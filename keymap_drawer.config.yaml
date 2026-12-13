@@ -1,0 +1,31 @@
+draw_config:
+  separate_combo_diagrams: true
+  combo_diagrams_scale: 3
+  shrink_wide_legends: 7
+  footer_text: TOTEM | Nano35-aligned shared positions; TOTEM has 3 extra keys
+parse_config:
+  raw_binding_map:
+    '&kp LC(LSHIFT)': Ctrl+Shift
+    '&bootloader': BOOT
+    '&studio_unlock': Studio Unlock
+    '&to 0': BASE
+    '&mo_dtap_to_NavNum':
+      t: NUM
+      h: hold
+      s: 2x toggle
+    '&mo_NumNav_dt_to_NavNum':
+      t: NUM
+      h: tap BASE
+      s: 2x NUM
+    '&n_b':
+      t: N
+      s: 2x B
+    '&b_n':
+      t: B
+      s: 2x N
+    '&t_dot_dt_to0':
+      t: .
+      s: 2x BASE
+    '&space_to0':
+      t: SPACE
+      s: 2x BASE
