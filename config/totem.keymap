@@ -564,10 +564,10 @@
         default_layer {
             label = "QWERTY";
             bindings = <
-                &ctrl_guard_alt_v  &ctrl_guard_alt_w  &ctrl_guard_alt_e  &alt_r_4        &alt_t_5       &kp Y                          &kp U            &kp I                    &kp O    &kp P
-                &kp C              &kp S              &hrm_L LSHFT D     &hrm_L LSHFT F  &ctrl_g_h      &kp H                          &hrm_r LSHIFT J  &hrm_r LSHIFT K          &kp L    &kp SEMICOLON
-&kp LEFT_SHIFT  &kp Z              &kp X              &kp A              &kp Q           &kp B          &kp N                          &kp M            &kp COMMA                &kp DOT  &ht QUESTION SLASH  &kp LSHFT
-                                                      &kp LCTRL          &kp LALT        &lt 1 SPACE    &space_shift LEFT_SHIFT SPACE  &kp RIGHT_ALT    &mo_NumNav_dt_to_NavNum
+                &ctrl_guard_alt_v  &ctrl_guard_alt_w    &ctrl_guard_alt_e  &alt_r_4        &alt_t_5       &kp Y                          &kp U            &kp I                    &kp O                &kp P
+                &kp C              &hrm_L LEFT_SHIFT S  &hrm_L LSHFT D     &hrm_L LSHFT F  &ctrl_g_h      &kp H                          &hrm_r LSHIFT J  &hrm_r LSHIFT K          &hrm_r LEFT_SHIFT L  &kp SEMICOLON
+&kp LEFT_SHIFT  &kp Z              &kp X                &kp A              &kp Q           &kp B          &kp N                          &kp M            &kp COMMA                &kp DOT              &ht QUESTION SLASH  &kp LSHFT
+                                                        &kp LCTRL          &kp LALT        &lt 1 SPACE    &space_shift LEFT_SHIFT SPACE  &kp RIGHT_ALT    &mo_NumNav_dt_to_NavNum
             >;
         };
 
