@@ -36,9 +36,9 @@ layers:
   - LCTRL
   - LALT
   - {t: SPACE, h: F|Nav}
+  - {t: SPACE, h: LEFT SHIFT}
   - RIGHT ALT
-  - {t: SPACE, h: LSHIFT}
-  - {t: NUM, h: tap BASE, s: 2x NUM}
+  - CAPSLOCK
   F|Nav:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
